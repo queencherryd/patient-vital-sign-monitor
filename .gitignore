@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# VS Code
+.vscode/
+
+# Downloaded and processed datasets
+data/raw/
+data/processed/
+
+# Environment variables
+.env
