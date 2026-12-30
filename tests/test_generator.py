@@ -2,13 +2,7 @@
 import pandas as pd
 import pytest
 
-from src.data_generation.generator import (
-    generate_patient_data,
-    introduce_missing_values,
-    introduce_duplicates,
-    introduce_invalid_values
-)
-
+from src.data_generation.generator import (generate_patient_data, introduce_missing_values, introduce_duplicates, introduce_invalid_values )
 
 # ---------------------------------------
 # Test data setup
